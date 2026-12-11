@@ -69,7 +69,7 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 
 ### Audio Deepfake Detection
 
-> **Towards Operationally Robust Deepfake Audio Detection: Synergizing Handcrafted and Self-supervised Representations**
+> **Towards Operationally Robust Deepfake Audio Detection: Synergizing Handcrafted and Self-supervised Representations**<br>
 > <sub>Jean A. F. Pinhata, José Remo Ferreira Brega, Kelton A. P. da Costa, João Paulo Papa, Alex M. G. de Almeida</sub>
 >
 > [![BRACIS — SBC](https://img.shields.io/badge/Evento-BRACIS_/_SBC-1E3A8A?style=flat-square)](https://sol.sbc.org.br/index.php/bracis)
@@ -78,7 +78,7 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 >
 > Investiga a sinergia entre representações acústicas manuais (CQCC e MFCC) e representações aprendidas por modelos autossupervisionados (Wav2Vec2, HuBERT e Whisper), avaliando discriminação, generalização *cross-dataset* e calibração probabilística.
 
-> **Lightweight Clustering of Cepstral Features for Deepfake Audio Detection**
+> **Lightweight Clustering of Cepstral Features for Deepfake Audio Detection**<br>
 > <sub>Jean Alex Firmino Pinhata, Douglas Rodrigues, Alex M. G. de Almeida, Kelton A. P. da Costa, João Paulo Papa</sub>
 >
 > ![Audio Forensics](https://img.shields.io/badge/Área-Audio_Forensics-1E3A8A?style=flat-square)
@@ -87,7 +87,7 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 >
 > Investiga estratégias computacionalmente leves de agrupamento sobre características cepstrais para identificação de padrões associados a áudios sintéticos e manipulados, visando eficiência em cenários práticos.
 
-> **Leveraging Self-Supervised Learning as Features in Audio Deepfake Detection**
+> **Leveraging Self-Supervised Learning as Features in Audio Deepfake Detection**<br>
 > <sub>Jean A. F. Pinhata, Douglas Rodrigues, Alex M. G. de Almeida, Kelton A. P. da Costa, João Paulo Papa</sub>
 >
 > ![Audio Forensics](https://img.shields.io/badge/Área-Self--Supervised_Speech-1E3A8A?style=flat-square)
@@ -99,7 +99,7 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 
 ### Artificial Intelligence in Education
 
-> **DISCALCULAI: A Computational Approach for the Identification of Dyscalculia in Educational Contexts**
+> **DISCALCULAI: A Computational Approach for the Identification of Dyscalculia in Educational Contexts**<br>
 > <sub>Jean Alex Firmino Pinhata, Mateus Natan Roes Salgueiro, Alex Marino Gonçalves de Almeida, Rosemeiry de Castro Prado</sub>
 >
 > [![ENIAC — SBC](https://img.shields.io/badge/Evento-ENIAC_/_SBC-1E3A8A?style=flat-square)](https://sol.sbc.org.br/index.php/eniac)
@@ -112,7 +112,7 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 
 ### Natural Language Processing
 
-> **Unsupervised Ensemble Clustering for Fake News Detection in Brazilian Portuguese using Contextual and Traditional Embeddings**
+> **Unsupervised Ensemble Clustering for Fake News Detection in Brazilian Portuguese using Contextual and Traditional Embeddings**<br>
 > <sub>Nathalia Raquel Bianchini, Jean Alex Firmino Pinhata, Alex Marino Gonçalves de Almeida, Rodrigo Capobianco Guido</sub>
 >
 > [![ENIAC — SBC](https://img.shields.io/badge/Evento-ENIAC_/_SBC-1E3A8A?style=flat-square)](https://sol.sbc.org.br/index.php/eniac)
@@ -189,12 +189,12 @@ Acredito que pesquisar em Inteligência Artificial vai além de treinar modelos:
 
 ## Conquistas e Reconhecimentos
 
-> ![2º Lugar](https://img.shields.io/badge/2º_Lugar-Best_Paper_Undergraduate_Track-B45309?style=flat-square)
-> **ENIAC 2026 — XXIII Encontro Nacional de Inteligência Artificial e Computacional (SBC)**
+> ![2º Lugar](https://img.shields.io/badge/2º_Lugar-Best_Paper_Undergraduate_Track-B45309?style=flat-square)<br>
+> **ENIAC 2026 — XXIII Encontro Nacional de Inteligência Artificial e Computacional (SBC)**<br>
 > Reconhecimento concedido pela Sociedade Brasileira de Computação à qualidade científica e técnica de trabalho submetido à trilha de graduação do ENIAC 2026.
 
-> ![1º Lugar](https://img.shields.io/badge/1º_Lugar-Hackathon_2024-0F766E?style=flat-square)
-> **Hackathon FATEC Ourinhos 2024**
+> ![1º Lugar](https://img.shields.io/badge/1º_Lugar-Hackathon_2024-0F766E?style=flat-square)<br>
+> **Hackathon FATEC Ourinhos 2024**<br>
 > Primeiro colocado na maratona de desenvolvimento tecnológico da Faculdade de Tecnologia de Ourinhos (FATEC Ourinhos), destacando a concepção e implementação prática de solução computacional sob prazo restrito.
 
 ---
