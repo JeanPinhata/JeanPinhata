@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jean Alex Firmino Pinhata
+### Jean Alex Firmino Pinhata
 
 **AI Researcher · Machine Learning · Deep Learning · Data Science**
 
