@@ -7,7 +7,7 @@
 **Mestrando em Ciência da Computação — [UNESP Bauru](https://www.fc.unesp.br/) · Tecnólogo em Ciência de Dados — [FATEC Ourinhos](https://fatecourinhos.edu.br/)**
 
 [![GitHub](https://img.shields.io/badge/GitHub-JeanPinhata-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JeanPinhata)
-[![UNESP Bauru](https://img.shields.io/badge/UNESP_Bauru-Mestrado_em_Ciência_da_Computação-005A9C?style=for-the-badge)](https://www.fc.unesp.br/#!/pos-graduacao/mestrado-doutorado/ciencia-da-computacao/)
+[![UNESP Bauru](https://img.shields.io/badge/UNESP_Bauru-Mestrado_em_Ciência_da_Computação-005A9C?style=for-the-badge)](https://www.ibilce.unesp.br/#!/pos-graduacao/programas-de-pos-graduacao/ciencia-da-computacao)
 [![FATEC Ourinhos](https://img.shields.io/badge/FATEC_Ourinhos-Ciência_de_Dados-B22222?style=for-the-badge)](https://fatecourinhos.edu.br/)
 
 </div>
@@ -38,7 +38,7 @@ Meu objetivo é contribuir para o avanço da Inteligência Artificial por meio d
 
 | Formação | Instituição | Situação |
 | :--- | :--- | :--- |
-| **Mestrado em Ciência da Computação** | [UNESP — Campus de Bauru](https://www.fc.unesp.br/#!/pos-graduacao/mestrado-doutorado/ciencia-da-computacao/) | Em andamento |
+| **Mestrado em Ciência da Computação** | [UNESP — Campus de Bauru](https://www.ibilce.unesp.br/#!/pos-graduacao/programas-de-pos-graduacao/ciencia-da-computacao) | Em andamento |
 | **Tecnologia em Ciência de Dados** | [FATEC Ourinhos](https://fatecourinhos.edu.br/) | Concluído |
 
 ---
